@@ -1,0 +1,5 @@
+name=input("Enter your name:")
+birth_year=input("Enter your birth year: ")
+age=2026-int(birth_year)
+print("your age is",age)
+print(f"{name} your age is {age} years old")
